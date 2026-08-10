@@ -5,7 +5,8 @@ LivePoll is a mini end-to-end Stellar + Soroban dApp: a multi-wallet polling app
 ## Level 3 Submission Checklist 
 
 - Live demo link: https://online-live-poll-three.vercel.app/
-- Demo video (1 minute) link: https://drive.google.com/file/d/1mFznU8JuuxYWcu140-rXJpEqO5WCSTW_/view?usp=sharing Test output screenshot (3+ passing tests): ✅ (see below)
+- Demo video (1 minute) link: https://drive.google.com/file/d/1mFznU8JuuxYWcu140-rXJpEqO5WCSTW_/view?usp=sharing 
+- Test output screenshot (3+ passing tests): ✅ (see below)
 - Public GitHub repo link: https://github.com/aksharmaworkaholic/Aug-lvl3--LivePoll
 - 3+ meaningful commits for Level 3: ✅
 
