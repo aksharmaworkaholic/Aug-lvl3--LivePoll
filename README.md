@@ -2,11 +2,11 @@
 
 LivePoll is a mini end-to-end Stellar + Soroban dApp: a multi-wallet polling app backed by a deployed Soroban smart contract on Stellar Testnet, with real-time contract event sync, transaction progress feedback, basic caching, and a small automated test suite.
 
-## Level 3 Submission Checklist (fill before submitting)
+## Level 3 Submission Checklist 
 
 - Live demo link: https://online-live-poll-three.vercel.app/
 - Demo video (1 minute) link: https://drive.google.com/file/d/1mFznU8JuuxYWcu140-rXJpEqO5WCSTW_/view?usp=sharing Test output screenshot (3+ passing tests): ✅ (see below)
-- Public GitHub repo link: https://github.com/awanind5924-alt/online-live-poll-3
+- Public GitHub repo link: https://github.com/aksharmaworkaholic/Aug-lvl3--LivePoll
 - 3+ meaningful commits for Level 3: ✅
 
 
@@ -41,7 +41,7 @@ This project demonstrates:
 🗳️ Voting
     ![Screenshot 2026-06-18 210545.png](screenshot/Screenshot%202026-06-18%20210545.png)
 ✅ CI/CD
-    ![Screenshot 2026-06-18 205459.png](screenshot/Screenshot%202026-06-18%20205459.png)
+    ![img.png](img.png)
 
 ## Mobile responsive screenshots
 
@@ -182,7 +182,6 @@ Walkthrough:
 
 ## Submission Notes
 
-- GitHub repository: `https://github.com/Sagar522290/livepoll.git`
 - The project includes multiple meaningful commits in git history
 - The contract is deployed on testnet and called from the frontend
 - Real-time event integration and visible transaction status are implemented
